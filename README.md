@@ -6,6 +6,8 @@ Windows 视频保存工具。免安装、单文件，下载后双击 `渡影.exe
 
 打开本仓库的 [Releases](https://github.com/Rainruan/duying/releases) 页面，下载最新版本里的 `渡影.exe`。
 
+也可以直接下载最新版：[duying.exe](https://github.com/Rainruan/duying/releases/latest/download/duying.exe)（保存后可改名为 `渡影.exe`）。
+
 - 适用系统：Windows 10 / 11 x64
 - 文件大小：约 62 MB
 - 无需安装，解压或直接双击运行
