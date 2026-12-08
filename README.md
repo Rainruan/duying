@@ -1,16 +1,25 @@
 # 渡影
 
-Windows 视频保存工具。免安装、单文件，下载后双击 `渡影.exe` 即可使用，不需要安装 .NET 或其他依赖。
+Windows 视频保存工具。提供安装版和免安装版两种下载方式。
 
-## 下载
+## 下载安装版（推荐）
 
-打开本仓库的 [Releases](https://github.com/Rainruan/duying/releases) 页面，下载最新版本里的 `渡影.exe`。
+打开 [Releases](https://github.com/Rainruan/duying/releases) 页面，下载最新版本里的 `duying-setup-v*.exe`，双击安装。
 
-也可以直接下载最新版：[duying.exe](https://github.com/Rainruan/duying/releases/latest/download/duying.exe)（保存后可改名为 `渡影.exe`）。
+也可以直接下载最新版安装包：[duying-setup-v1.2.exe](https://github.com/Rainruan/duying/releases/latest/download/duying-setup-v1.2.exe)
+
+- 安装过程中可勾选「创建桌面快捷方式」
+- 默认装到当前用户目录，不需要管理员权限，不会弹 UAC
+- 开始菜单里有「渡影」和「卸载 渡影」入口，可在控制面板正常卸载
+- 覆盖安装会更新程序但保留你的设置
+
+首次运行若浏览器提示「未知发布者」，选择「仍要保留 → 仍要运行」即可。安装包未做代码签名，这是正常现象。
+
+## 免安装版（旧版）
+
+如果你想直接双击运行、不安装，可以从 [v1.1 发布页](https://github.com/Rainruan/duying/releases/tag/v1.1) 下载 `duying.exe`（约 60 MB，自包含 win-x64，不用装 .NET）。保存后想改回中文名可重命名为 `渡影.exe`。
 
 - 适用系统：Windows 10 / 11 x64
-- 文件大小：约 62 MB
-- 无需安装，解压或直接双击运行
 
 ## 使用
 
