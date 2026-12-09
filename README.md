@@ -6,7 +6,7 @@ Windows 视频保存工具。提供安装版和免安装版两种下载方式。
 
 打开 [Releases](https://github.com/Rainruan/duying/releases) 页面，下载最新版本里的 `duying-setup-v*.exe`，双击安装。
 
-也可以直接下载最新版安装包：[duying-setup-v1.9.exe](https://github.com/Rainruan/duying/releases/latest/download/duying-setup-v1.9.exe)
+也可以直接下载最新版安装包：[duying-setup-v2.0.exe](https://github.com/Rainruan/duying/releases/latest/download/duying-setup-v2.0.exe)
 
 - 安装过程中可勾选「创建桌面快捷方式」
 - 默认装到当前用户目录，不需要管理员权限，不会弹 UAC
